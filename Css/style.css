@@ -1,0 +1,56 @@
+.home{
+background-image: url(../img/oo.jpeg);
+background-position: center center;
+background-size: cover;
+height: 100vh;
+width: 100%;
+color: white
+
+  
+}
+
+
+.home1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0,0,0,0.6);
+    width: 100%;
+    height: 100%;
+}
+
+.home2 h1::after{
+content: "|";
+animation-name: eslam;
+animation-duration: 6s;
+animation-iteration-count: infinite;
+}
+@keyframes eslam{
+0%{content: "|";}
+10%{content: "H|";}
+20%{content: "HI|";}
+30%{content: "HIM|";}
+40%{content: "HIMS|";}
+50%{content: "|";}
+60%{content: "|HIMS";}
+70%{content: "|HIM";}
+80%{content: "|HI";}
+90%{content: "|H";}
+100%{content: "|";}
+}
+
+
+.s2{
+    background-color: rgb(113, 174, 194);
+   padding-top: 5%;
+   padding-bottom: 5%;
+
+}
+.carousel-inner{
+    padding-top: 8%;
+}
+.ds{
+    padding-top: 10%;
+    padding-bottom: 10%;
+    padding-right: 10%;
+}
